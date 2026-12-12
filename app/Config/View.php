@@ -70,4 +70,12 @@ class View extends BaseView
      *   ''          -> app/Views/Example/Blog/post/card.php (direct mapping)
      */
     public string $appOverridesFolder = 'overrides';
+
+    /**
+     * When true, Parser conditionals may only contain variables, literals,
+     * arithmetic, comparison and logical operators, and parentheses. Enable
+     * this when less-trusted users can edit Parser templates. Can be overridden per
+     * call with the `restrictConditionals` render option.
+     */
+    public bool $restrictParserConditionals = false;
 }
